@@ -1,0 +1,9 @@
+# robots.txt - 轻量导航（纯静态站）
+User-agent: *
+Allow: /
+Disallow: /index_backup
+
+# 站点地图（百度 / 必应 / 谷歌 通用）
+Sitemap: https://www.ao.cx/sitemap.xml
+
+# IndexNow 验证文件：https://www.ao.cx/86fa218c7ba15bc505e04b2c59846d68.txt
