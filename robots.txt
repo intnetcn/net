@@ -1,7 +1,6 @@
 # robots.txt - 轻量导航（纯静态站）
 User-agent: *
 Allow: /
-Disallow: /index_backup
 
 # 站点地图（百度 / 必应 / 谷歌 通用）
 Sitemap: https://www.ao.cx/sitemap.xml
